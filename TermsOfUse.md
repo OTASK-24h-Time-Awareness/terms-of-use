@@ -1,6 +1,6 @@
 # OTASK Terms of Use
 
-**Last updated: June 24, 2026**
+**Last updated: November 12, 2026**
 
 These Terms of Use ("Terms") govern your use of OTASK ("the App", "we", "us"), a personal time-management app built around a 24-hour visual planner. By downloading or using the App, you agree to these Terms. If you do not agree, do not use the App.
 
@@ -20,12 +20,26 @@ You are responsible for maintaining your own backups. Uninstalling the App remov
 
 ## 3. Subscriptions & Purchases
 
-OTASK offers a free trial, after which full access is available through:
+### 3.1 Free Trial
+
+When you first start the App, you get **3 days of full access free of charge**. This free trial does not require any payment details and never turns into a paid plan on its own. When it ends, a paid plan is required to continue using the App. The free trial is offered once: reinstalling the App does not start a new one.
+
+### 3.2 Paid Plans
+
+After the free trial, full access is available through:
 
 - An **auto-renewable subscription** (Monthly or Yearly), or
 - A one-time **Lifetime** purchase.
 
-All payments are processed by **Apple** through the App Store. Auto-renewable subscriptions renew automatically unless canceled at least 24 hours before the end of the current period. You can manage or cancel your subscription in **Settings → your Apple ID → Subscriptions**. Cancellation takes effect at the end of the current billing period. Except where required by law, payments are non-refundable and no refunds are provided for partial subscription periods. The Lifetime option is a single payment that grants continued access without auto-renewal.
+Prices are shown in the App before you purchase and may vary by country. The Lifetime option is a single payment that grants continued access without auto-renewal.
+
+### 3.3 Introductory Free Trial on Subscriptions
+
+The Monthly and Yearly subscriptions may include an **introductory free trial (currently 7 days)** for eligible users. Eligibility is determined by Apple, and an introductory offer is generally available only once per Apple Account. **Unless you cancel at least 24 hours before the introductory free trial ends, it automatically converts into a paid subscription**, and your Apple Account is charged the subscription price shown at purchase. Any unused portion of a free trial is forfeited when you purchase a subscription, where applicable.
+
+### 3.4 Billing, Renewal & Cancellation
+
+All payments are processed by **Apple** through the App Store and are charged to your Apple Account at confirmation of purchase or, for a subscription with an introductory free trial, when that trial ends. Auto-renewable subscriptions renew automatically at the same price and period unless canceled at least 24 hours before the end of the current period; your account is charged for renewal within 24 hours before the current period ends. You can manage or cancel your subscription in **Settings → your Apple ID → Subscriptions**. Cancellation takes effect at the end of the current billing period. Refunds are handled by Apple under its own policies; except where required by law, no refunds are provided for partial subscription periods. You can restore previous purchases on any of your devices from the App's settings.
 
 We use **RevenueCat, Inc.** to manage and validate purchases. See our Privacy Policy for details.
 
